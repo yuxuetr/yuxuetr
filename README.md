@@ -44,7 +44,6 @@ Hi, I'm **yuxuetr (鱼雪)** — an independent **Full-Stack, AI & Rust Remote D
 | [**dioxus-ui**](https://github.com/dioxuspress/dioxus-ui)&nbsp;·&nbsp;[Site](https://dxui.dev) | 100 shadcn/ui-style components for Dioxus 0.7 with headless accessible primitives, Tailwind CSS & `dxui` CLI | `Rust` `Dioxus` `Tailwind` |
 | [**yanshi**](https://github.com/yeying-ai/yanshi)&nbsp;·&nbsp;[Site](https://yanshi.dev) | Multimodal content-production runtime in Rust: turn ideas, repos & PDFs into PPTX slides, narrated 1080p videos & Typst PDFs via DAGs, ReAct agents & MCP | `Rust` `AI Agents` `MCP` |
 | [**phonon**](https://github.com/yeying-ai/phonon) | Comprehensive Rust audio processing & AI podcast engine — DSP, EBU R128 LUFS, TTS/STT, Axum API, MCP server, WASM & Dioxus Studio | `Rust` `Audio DSP` `AI` |
-| [**seekcli**](https://github.com/yeying-ds/seekcli)&nbsp;·&nbsp;[Site](https://yeying-ds.github.io/seekcli/) | Local Rust coding agent for the terminal — ReAct loop, typed subagents, curated skills, clipboard vision, safety policy gate & MCP | `Rust` `CLI` `Agent` |
 | [**axum-template**](https://github.com/yuxuetr/axum-template) | Generalized, production-oriented web application template for Rust Axum (`33+ ★`) | `Rust` `Axum` `Tokio` |
 | [**rust-template**](https://github.com/yuxuetr/rust-template) | Ready-to-use `cargo-generate` Rust project starter template with tooling & project conventions | `Rust` `Template` `CLI` |
 
